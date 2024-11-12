@@ -1,6 +1,6 @@
 # Welcome to the Automated-Judge-System-Inator Wiki!
 
-### Important Wise Words To Note:
+### Wise Words To Note:
 > 1. Wait for Java to fire up!
 > 2. Put your main submission folder in src/main/java/resources 
 > (Make sure its had the name "Submission_Batch_(a number)")
