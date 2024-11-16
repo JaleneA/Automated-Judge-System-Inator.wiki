@@ -25,13 +25,3 @@ Welcome to the **Automated-Judge-System-Inator** (AJSI) wiki! AJSI is an student
 
 ## Getting Started
 Ready to dive in? Check out the [Getting Started](Getting-Started) page to set up the project and start using it in minutes!
-
----
-
-## Contributing
-We welcome contributions! Whether you’re reporting bugs, suggesting features, or writing code, check out our [Contributing](Contributing) guide for more details.
-
----
-
-## License
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
