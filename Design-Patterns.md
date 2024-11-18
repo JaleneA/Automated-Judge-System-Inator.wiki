@@ -192,7 +192,7 @@ The **Template Pattern** defines the structure of an algorithm in a method, allo
   
 ### Relevant Code (Template Pattern)
 
-The following code snippet demonstrates the **Template Pattern** in action. In this case, the [ZipExtractorTemplate](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/template/ZipExtractorTemplate.java) class defines the overall algorithm for extracting files, while subclasses can implement the specific extraction logic.
+The following code snippet demonstrates the **Template Pattern** in action. In this case, the [ZipExtractorTemplate](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/template/ZipExtractorTemplate.java) class defines the overall algorithm for extracting files, while subclasses like [ZipExtractor](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/template/ZipExtractor.java) can implement the specific extraction logic.
 
 ```java
 public abstract class ZipExtractorTemplate {
@@ -265,6 +265,8 @@ public class ZipExtractor extends ZipExtractorTemplate {
         }
         return files[0];
     }
+
+    // Other business logic methods, helper methods, etc.
 }
 ```
 
