@@ -130,7 +130,7 @@ Note: Ensure that the `Main-Class` attribute is correctly set in the `MANIFEST.M
 <plugin>
     <groupId>org.apache.maven.plugins</groupId>
     <artifactId>maven-shade-plugin</artifactId>
-    <version>3.2.4</version>
+    <version>3.6.0</version>
     <executions>
         <execution>
             <phase>package</phase>
