@@ -5,12 +5,13 @@ This guide will help you get started with setting up, building, and running the 
 ## Table of Contents
 
 - [Prerequisites](#prerequisites)
+  - [Java Development Kit (JDK) 21](#java-development-kit-jdk-21)
+  - [Apache Maven 3.6 or higher](#apache-maven-36-or-higher)
+  - [Git](#git)
+  - [JDK and Maven Setup Tutorial Videos](#jdk-and-maven-setup-tutorial-videos)
 - [Cloning the Repository](#cloning-the-repository)
 - [Building the Project](#building-the-project)
 - [Running the Application](#running-the-application)
-- [IDE Setup (Optional)](#ide-setup-optional)
-- [Testing the Project](#testing-the-project)
-- [Troubleshooting](#troubleshooting)
 
 ## Prerequisites
 
@@ -124,6 +125,7 @@ Run the packaged .jar file:
 ```bash
 java -jar Automated-Judge-System-Inator-1.0-SNAPSHOT.jar
 ```
+
 Note: Ensure that the `Main-Class` attribute is correctly set in the `MANIFEST.MF` file by checking or modifying the `maven-shade-plugin` configuration in your `pom.xml`:
 
 ```xml
