@@ -175,3 +175,105 @@ public interface TestMarker {
 ---
 
 ## Template
+
+The **Template Pattern** defines the structure of an algorithm in a method, allowing subclasses to implement specific steps of the algorithm without changing its overall structure. It is commonly used when you have a common workflow that involves certain fixed steps but allows specific variations in some steps.
+
+### Purpose (Template Pattern)
+
+- To define the skeleton of an algorithm in a base class, deferring some steps to subclasses.
+- To allow subclasses to override certain steps of the algorithm without changing its overall structure.
+- To enable code reuse by centralizing common behavior and isolating variations in subclasses.
+
+### Key Responsibilities (Template Pattern)
+
+- Define the algorithm's structure in the base class with the **template method**.
+- Allow subclasses to implement specific steps of the algorithm without modifying the algorithm's structure.
+- Maintain control over the overall process while offering flexibility for variations.
+  
+### Relevant Code (Template Pattern)
+
+The following code snippet demonstrates the **Template Pattern** in action. In this case, the [ZipExtractorTemplate](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/template/ZipExtractorTemplate.java) class defines the overall algorithm for extracting files, while subclasses can implement the specific extraction logic.
+
+```java
+public abstract class ZipExtractorTemplate {
+    // Concrete template method defining the overall extraction process
+    public List<File> extract(String baseDirectory, File outputDir) throws IOException {
+        // Call the abstract methods that subclasses must implement
+
+        // Step Uno: Find The Main Zip Folder
+        File mainZipFile = findZipFile(baseDirectory);
+
+        // Step Dos: Extract Main Zip & Collect Student Zip Folders
+        List<File> studentZipFiles = extractMainZip(mainZipFile, outputDir);
+        return studentZipFiles;
+    }
+
+    // Abstract methods for subclasses to implement: Extraction logic
+    protected abstract File findZipFile(String baseDirectory) throws IOException;
+    protected abstract List<File> extractMainZip(File mainZipFile, File outputDir) throws IOException;   
+}
+
+
+public class ZipExtractor extends ZipExtractorTemplate {
+    // Implement the specific extraction logic for this subclass
+    @Override
+    protected List<File> extractMainZip(File mainZipFile, File outputDir) throws IOException {
+        List<File> studentZips = new ArrayList<>();
+
+        File submissionsDir = new File(outputDir, "submissions");
+        if (!submissionsDir.exists()) {
+            submissionsDir.mkdirs();
+        }
+
+        try (ZipInputStream zipInputStream = new ZipInputStream(new FileInputStream(mainZipFile))) {
+            ZipEntry entry;
+            while ((entry = zipInputStream.getNextEntry()) != null) {
+                if (!entry.isDirectory() && entry.getName().endsWith(".zip")) {
+                    String zipFileName = entry.getName();
+
+                    // Skip files that don't follow the naming convention
+                    if (!studentZipPattern.matcher(zipFileName).matches()) {
+                        String message = "Skipping Folder: " + zipFileName + " (Invalid Naming Convention For Student Submission)\n";
+                        System.out.println(message);
+                        logMissingFiles(message);
+                        continue;
+                    }
+
+                    File studentZip = new File(submissionsDir, zipFileName);
+                    try (FileOutputStream fileOutputStream = new FileOutputStream(studentZip)) {
+                        byte[] buffer = new byte[1024];
+                        int bytesRead;
+                        while ((bytesRead = zipInputStream.read(buffer)) != -1) {
+                            fileOutputStream.write(buffer, 0, bytesRead);
+                        }
+                    }
+                    studentZips.add(studentZip);
+                }
+                zipInputStream.closeEntry();
+            }
+        }
+        return studentZips;
+    }
+    
+    @Override
+    protected File findZipFile(String baseDirectory) throws IOException {
+        File dir = new File(baseDirectory);
+        File[] files = dir.listFiles((d, name) -> name.matches(mainZipPattern));
+
+        if (files == null || files.length == 0) {
+            throw new IOException("Main zip file not found in directory: " + baseDirectory);
+        }
+        return files[0];
+    }
+}
+```
+
+### Limitations of Template Pattern
+
+1. **Inflexibility for Non-Linear Workflows**: The Template Pattern works best when the algorithm has a clear, linear structure. For workflows that involve dynamic decision-making, it might not be suitable.
+
+2. **Increased Complexity in Subclasses**: While the pattern promotes code reuse, it can lead to overly complex subclasses when too many steps need to be customized. The base class may become overly abstract, leading to confusion or hard-to-maintain code.
+
+3. **Difficulty with Changing Common Behavior**: If the common behavior (in the template method) needs to change frequently, this may require modifications to the base class, affecting all subclasses. In such cases, a more flexible design might be needed.
+
+4. **Hard to Adapt for Parallel Steps**: If the algorithm contains steps that can run in parallel or independent stages, the Template Pattern might not be the best choice, as it inherently enforces a sequential flow of execution.
