@@ -62,6 +62,7 @@ This 2022 video by **edureka!** details the setup process for JDK and Maven on W
 ](https://img.youtube.com/vi/WASIyomqarc/0.jpg)](https://www.youtube.com/watch?v=WASIyomqarc)
 
 This 2020 video by **Jahmal Richard** details the setup process for Maven on a MAC OS:
+
 [![How To Install Maven On Mac OS Step By Step Tutorial](https://img.youtube.com/vi/uZ1yNWKd7zM/0.jpg)](https://www.youtube.com/watch?v=uZ1yNWKd7zM)
 
 ## Cloning the Repository
