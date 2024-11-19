@@ -75,3 +75,15 @@ This page lists the key resources, tools, and documentation that were used or in
 ---
 
 ## Acknowledgements
+
+### Jalene
+
+- Dr. Phaedra Mohammed - For her patience and guidance.
+
+- Mr. Keshan Moosai - For his reassurance and well wishes.
+
+- My mom - For looking out for my mental and physical health.
+
+### Skyler
+
+- My mother, for always being there for me when I need her most.
