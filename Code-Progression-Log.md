@@ -1,5 +1,7 @@
-Hey Hey, Jalene Armstrong here!
-In light of recent dishonest academic activity in our course, our lecture included an additional requirement for the Wiki, and that is to display a code progression log of sorts, as the main programmer I'll document this section and display my code progression in the format of a timeline of events
+* Hey Hey, Jalene Armstrong here ~
+> In light of recent dishonest academic activity in our course, our lecture included an additional requirement for the Wiki, and that is to display a code progression log of sorts, as the main programmer I'll document this section and display my code progression in the format of a timeline of events
+
+***
 
 # Timeline Of Events
 
@@ -35,8 +37,7 @@ I emailed Dr. Mohammed several questions on areas I was confused about, those qu
 * And ended the email with stating that’ll I’ll be meeting her in-person for her office hours to ask more code-specific questions, which occurred the next day.
 
 * That same day, I planned to type up a Progress Log documentation for my team members to be up-to-speed with the progression of the code, so I created a google doc, and after sending the email I populated it.
-
-[Activity 02 - Documentation](https://docs.google.com/document/d/1HHd-bjA545MWYcZ63CjhJrF0b42yfw0xhSxC6vcVNxU/edit?usp=sharing)
+* [Activity 02 - Documentation](https://docs.google.com/document/d/1HHd-bjA545MWYcZ63CjhJrF0b42yfw0xhSxC6vcVNxU/edit?usp=sharing)
 
 ## November 8th
 
@@ -51,7 +52,7 @@ On Fridays, my first lecture is @9am for Human-Computer Interaction, but I plann
 > * Said the tests are good to be in main (its where its supposed to be).
 > * Said the only files to be in the test folder is the system evaluation code.
 
-The day after, I implemented two(2) of miss’ suggestions/instructions, specifically bullet point #2 and #4.
+The day after (November 9th), I implemented two of miss’ suggestions/instructions, specifically bullet point #2 and #4.
 
 ## November 9th
 1. [Implemented Template pattern for ZipExtracting](https://github.com/JaleneA/Automated-Judge-System-Inator/commit/6151ef33638d80673407bd865a10a635f5f94f93)
