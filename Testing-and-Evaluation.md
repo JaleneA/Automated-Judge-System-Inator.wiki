@@ -76,21 +76,21 @@ The [ChatBotGeneratorTest](https://github.com/JaleneA/Automated-Judge-System-Ina
 - [@ronaldowalker](https://github.com/ronaldowalker/) is responsible for structural tests.
 
 1. **`testGenerateChatBotLLMMethodExists()`:**
-    - **Objective:** Verify that the `generateChatBotLLM()` method exists in the `ChatBotGeneratorProxy` class.
+    - **Objective:** Verify that the `generateChatBotLLM()` method exists.
     - **Details:**
         - **Input:** The `ChatBotGeneratorProxy` class.
         - **Expected Result:** The `generateChatBotLLM()` method with an `int` parameter exists.
     - **Failure Message:** `"Method 'generateChatBotLLM' with int parameter not found in ChatBotGenerator Class."`
 
 2. **`testGenerateChatBotLLMIsPublic()`:**
-    - **Objective:** Verify that the `generateChatBotLLM()` method is public in the `ChatBotGeneratorProxy` class.
+    - **Objective:** Verify that the `generateChatBotLLM()` method is public.
     - **Details:**
         - **Input:** The `ChatBotGeneratorProxy` class.
         - **Expected Result:** The `generateChatBotLLM()` method is `public`.
     - **Failure Message:** `"The 'generateChatBotLLM' method should be public in the ChatBotGenerator class."`
 
 3. **`testGenerateChatBotLLMReturnString()`:**
-    - **Objective:** Verify that the `generateChatBotLLM` method returns a `String` in the `ChatBotGeneratorProxy` class.
+    - **Objective:** Verify that the `generateChatBotLLM` method returns a `String`.
     - **Details:**
         - **Input:** The `generateChatBotLLM()` method.
         - **Expected Result:** The method returns a `String`.
@@ -197,7 +197,7 @@ The [ChatBotPlatformTest](https://github.com/JaleneA/Automated-Judge-System-Inat
     - **Failure Message:** `"Method 'getChatBotList' not found in ChatBotPlatform Class."`
 
 7. **`testGetChatBotListIsPublic()`:**
-    - **Objective:** Verify that the method `getChatBotList()` is `public`.
+    - **Objective:** Verify that the `getChatBotList()` method is `public`.
     - **Details:**
         - **Input:** The `ChatBotPlatformProxy` class.
         - **Expected Result:** Method is accessible with a `public` modifier.
@@ -224,14 +224,14 @@ The [ChatBotPlatformTest](https://github.com/JaleneA/Automated-Judge-System-Inat
         - **Expected Result:** Method is accessible with a `public` modifier.
     - **Failure Message:** `"The 'interactWithBot' method should be public in the ChatBotPlatform class."`
 
-11. **`testInteractWithBotReturnString()`**
-    - **Objective:** Verify that the `interactWithBot()`method returns a `String`.
+11. **`testInteractWithBotReturnString()`:**
+    - **Objective:** Verify that the `interactWithBot()` method returns a `String`.
     - **Details:**
         - **Input:** The `ChatBotPlatformProxy` class.
         - **Expected Result:** Method returns a `String`.
     - **Failure Message:** `"The 'interactWithBot' method should return a string."`
 
-12. **`testGetChatBotList()`**
+12. **`testGetChatBotList()`:**
     - **Objective:** Verify the behaviour of `getChatBotList()` after adding chatbots.
     - **Details:**
         - **Setup:** Add chatbots with codes `1` and `2` using `addChatBot()`.
@@ -241,7 +241,7 @@ The [ChatBotPlatformTest](https://github.com/JaleneA/Automated-Judge-System-Inat
         - `"ChatBot list should not be null."`
         - `"ChatBot list should contain 'Your ChatBots' header."`
 
-13. **`testInteractWithValidBot()`**
+13. **`testInteractWithValidBot()`:**
     - **Objective:** Verify interaction with a *valid* chatbot after adding it.
     - **Details:**
         - **Setup:** Add a bot using `addChatBot(1)`.
@@ -249,7 +249,7 @@ The [ChatBotPlatformTest](https://github.com/JaleneA/Automated-Judge-System-Inat
         - **Expected Result:** A non-`null` response string.
     - **Failure Message:** `"Response should not be null."`
 
-14. **`testInteractWithInvalidBot()`**
+14. **`testInteractWithInvalidBot()`:**
     - **Objective:** Verify interaction with an *invalid* chatbot.
     - **Details:**
         - **Setup:** Do not add any bots.
@@ -266,28 +266,28 @@ The [ChatBotSimulationTest](https://github.com/JaleneA/Automated-Judge-System-In
 - [@jalenearmstrong](https://github.com/JaleneA) is responsible for a modified structural test for the proxy environment.
 - [@ronaldowalker](https://github.com/ronaldowalker/) is responsible for structural tests.
 
-1. **`testMainMethodExists()`**
+1. **`testMainMethodExists()`:**
     - **Objective:** Verify the existence of the 'main()' method in the `ChatBotSimulation` class.
     - **Details:**
         - **Setup:** Retrieve the `ChatBotSimulation` class via the `ChatBotSimulationProxy`.
         - **Expected Result:** The `main()` method is present and declared in the class.
     - **Failure Message:** `"Method 'main' not found in ChatBotSimulation Class."`
 
-2. **`testMainIsPublic()`**
+2. **`testMainIsPublic()`:**
     - **Objective:** Verify that the `main()` method is `public`.
     - **Details:**
         - **Setup:** Retrieve the `ChatBotSimulation` class via the `ChatBotSimulationProxy`.
         - **Expected Result:** The `main` method is accessible with a `public` modifier.
     - **Failure Message:** `"The 'main' method should be public in ChatBotSimulation."`
 
-3. **`testMainIsStatic()`**
+3. **`testMainIsStatic()`:**
     - **Objective:** Verify that the `main()` method is `static`.
     - **Details:**
         - **Setup:** Retrieve the `ChatBotSimulation` class via the `ChatBotSimulationProxy`.
         - **Expected Result:** The `main` method is declared as `static`.
     - **Failure Message:** `"The 'main' method should be static in ChatBotSimulation."`
 
-4. **`testMainReturnsVoid()`**
+4. **`testMainReturnsVoid()`:**
     - **Objective:** Verify that the `main()` method returns `void`.
     - **Details:**
         - **Setup:** Retrieve the `ChatBotSimulation` class via the `ChatBotSimulationProxy`.
@@ -303,484 +303,220 @@ The [ChatBotTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/
 - [@jalenearmstrong](https://github.com/JaleneA) is responsible for the functionality tests and a modified structural test for the proxy environment.
 - [@ronaldowalker](https://github.com/ronaldowalker/) is responsible for the structural tests.
 
-1. **`testAttributeNumResponsesGeneratedExists()`**
-    - **Objective:** Verify that the `numResponsesGenerated` field exists in the `ChatBot` class.
+1. **`testAttributeNumResponsesGeneratedExists()`:**
+    - **Objective:** Verify that the `numResponsesGenerated` field exists.
     - **Details:**
         - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
         - **Expected Result:** The field exists.
     - **Failure Messsage:** `"Attribute 'numResponsesGenerated' does not exist in the ChatBot class"`
 
-    /**
-  - Verifies that the 'numResponsesGenerated' field is of type int.
-  -
-  - @throws AssertionError if the field's type is not int.
-     */
-    @Test
-    public void testNumResponsesGeneratedIsInt() {
-        try {
-            Field field = chatBotDefault.getClass().getDeclaredField("numResponsesGenerated");
-            assertEquals(int.class, field.getType(),
-                    "The 'numResponsesGenerated' attribute should be of type int");
-        } catch (NoSuchFieldException e) {
-            throw new AssertionError("Attribute 'numResponsesGenerated' should exist in the ChatBot class", e);
-        }
-    }
+2. **`testNumResponsesGeneratedIsInt()`:**
+    - **Objective:** Verify that the `numResponsesGenerated` field is of type `int`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The field is of type `int`.
+    - **Failure Message:** `"The 'numResponsesGenerated' attribute should be of type int"`
 
-    /**
-  - Verifies that the 'numResponsesGenerated' field is private in the ChatBot
-  - class.
-  -
-  - @throws AssertionError if the field is not private.
-     */
-    @Test
-    public void testNumResponsesGeneratedIsPrivate() {
-        try {
-            Field field = chatBotDefault.getClass().getDeclaredField("numResponsesGenerated");
-            assertTrue(Modifier.isPrivate(field.getModifiers()),
-                    "The 'numResponsesGenerated' field should be private in the ChatBot class");
-        } catch (NoSuchFieldException e) {
-            throw new AssertionError("Field 'numResponsesGenerated' should exist in the ChatBot class", e);
-        }
-    }
+3. **`testNumResponsesGeneratedIsPrivate()`:**
+    - **Objective:** Verify that the `numResponsesGenerated` field is `private`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The field has a `private` accessor.
+    - **Failure Message:** `"The 'numResponsesGenerated' field should be private in the ChatBot class"`
 
-    /**
-  - Verifies that the 'messageNumber' field exists in the ChatBot class.
-  -
-  - @throws AssertionError if the field does not exist.
-     */
-    @Test
-    public void testAttributemessageNumberExists() {
-        try {
-            Field field = chatBotDefault.getClass().getDeclaredField("messageNumber");
-            assertNotNull(field);
-        } catch (NoSuchFieldException e) {
-            throw new AssertionError("Attribute 'messageNumber' does not exist in the ChatBot class");
-        }
-    }
+4. **`testAttributemessageNumberExists()`:**
+    - **Objective:** Verify that the `messageNumber` field exists.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The field exists.
+    - **Failure Message:** `"Attribute 'messageNumber' does not exist in the ChatBot class"`
 
-    /**
-  - Verifies that the 'messageNumber' field is of type int.
-  -
-  - @throws AssertionError if the field's type is not int.
-     */
-    @Test
-    public void testmessageNumberIsInt() {
-        try {
-            Field field = chatBotDefault.getClass().getDeclaredField("messageNumber");
-            assertEquals(int.class, field.getType(),
-                    "The 'messageNumber' attribute should be of type int");
-        } catch (NoSuchFieldException e) {
-            throw new AssertionError("Attribute 'messageNumber' should exist in the ChatBot class", e);
-        }
-    }
+5. **`testmessageNumberIsInt()`:**
+    - **Objective:** Verify that the `messageNumber` field is of type `int`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The field is of type `int`.
+    - **Failure Message:** `"The 'messageNumber' attribute should be of type int"`
 
-    /**
-  - Verifies that the default constructor of the ChatBot class exists.
-  -
-  - @throws AssertionError if the constructor does not exist.
-     */
-    @Test
-    public void testDefaultChatBotConstructorExists() {
-        try {
-            Constructor<?> defaultConstructor = chatBotDefault.getClass().getDeclaredConstructor();
-            assertNotNull(defaultConstructor);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("default constructor 'ChatBot()' does not exist in the ChatBot class");
-        }
-    }
+6. **`testDefaultChatBotConstructorExists()`:**
+    - **Objective:** Verify that the default constructor of the `ChatBot` class exists.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The default constructor exists.
+    - **Failure Message:** `"default constructor 'ChatBot()' does not exist in the ChatBot class"`
 
-    /**
-  - Verifies that the default constructor of the ChatBot class is public.
-  -
-  - @throws AssertionError if the constructor is not public.
-     */
-    @Test
-    public void testDefaultChatBotConstructorIsPublic() {
-        try {
-            Constructor<?> defaultConstructor = chatBotDefault.getClass().getDeclaredConstructor();
-            assertTrue(Modifier.isPublic(defaultConstructor.getModifiers()),
-                    "The 'ChatBot' constructor should be public in the ChatBot class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("default constructor 'ChatBot()' does not exist in the ChatBot class", e);
-        }
-    }
+7. **`testDefaultChatBotConstructorIsPublic()`:**
+    - **Objective:** Verify that the default constructor of the `ChatBot` class is `public`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The default constructor has a public accessor.
+    - **Failure Message:** `"The 'ChatBot' constructor should be public in the ChatBot class"`
 
-    /**
-  - Verifies that the overloaded constructor of the ChatBot class exists.
-  -
-  - @throws AssertionError if the constructor does not exist.
-     */
-    @Test
-    public void testOverloadhatBotConstructorExists() {
-        try {
-            Constructor<?> defaultConstructor = chatBotDefault.getClass().getDeclaredConstructor(int.class);
-            assertNotNull(defaultConstructor);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("overload constructor 'ChatBot(int)' does not exist in the ChatBot class");
-        }
-    }
+8. **`testOverloadhatBotConstructorExists()`:**
+    - **Objective:** Verify that the overloaded constructor of the `ChatBot` class exists.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The overloaded constructor exists.
+    - **Failure Message:** `"overload constructor 'ChatBot()' does not exist in the ChatBot class"`
 
-    /**
-  - Verifies that the overloaded constructor of the ChatBot class is public.
-  -
-  - @throws AssertionError if the constructor is not public.
-     */
-    @Test
-    public void testOverloadhatBotConstructorIsPublic() {
+9. **`testOverloadhatBotConstructorIsPublic()`:**
+    - **Objective:** Verify that the overloaded constructor of the `ChatBot` class is `public`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The overloaded constructor has a public accessor.
+    - **Failure Message:** `"The 'ChatBot' overload constructor should be public in the ChatBot class"`
 
-        try {
-            Constructor<?> defaultConstructor = chatBotDefault.getClass().getDeclaredConstructor();
-            assertTrue(Modifier.isPublic(defaultConstructor.getModifiers()),
-                    "The 'ChatBot' overload constructor should be public in the ChatBot class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("overload constructor 'ChatBot()' does not exist in the ChatBot class", e);
-        }
-    }
+10. **`testGetChatBotNameMethodExists()`:**
+    - **Objective:** Verify that the `getChatBotName()` method exists.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method exists.
+    - **Failure Message:** `"Method 'getChatBotName' not found in ChatBot Class."`
 
-    /**
-  - Verifies that the 'getChatBotName' method exists in the ChatBot class.
-  -
-  - @throws AssertionError if the method does not exist.
-     */
-    @Test
-    public void testGetChatBotNameMethodExists() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("getChatBotName");
-            assertNotNull(method);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getChatBotName' not found in ChatBot Class.");
-        }
-    }
+11. **`testGetChatBotNameIsPublic()`:**
+    - **Objective:** Verify that the `getChatBotName()` method is `public`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method has a public accessor.
+    - **Failure Message:** `"The 'getChatBotName' method should be public in the ChatBot class"`
 
-    /**
-  - Verifies that the 'getChatBotName' method is public in the ChatBot class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testGetChatBotNameIsPublic() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("getChatBotName");
-            assertTrue(Modifier.isPublic(method.getModifiers()),
-                    "The 'getChatBotName' method should be public in the ChatBot class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getChatBotName' should exist in the ChatBot class", e);
-        }
-    }
+12. **`testGetChatBotNameReturnString()`:**
+    - **Objective:** Verify that the `getChatBotName()` method returns a `String`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method returns a `String`.
+    - **Failure Message:** `"The 'getChatBotName' method should return a String"`
 
-    /**
-  - Verifies that the 'getChatBotName' method returns a String in the ChatBot
-  - class.
-  -
-  - @throws AssertionError if the return type is not String.
-     */
-    @Test
-    public void testGetChatBotNameReturnString() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("getChatBotName");
-            assertEquals(String.class, method.getReturnType(),
-                    "The 'getChatBotName' method should return a String");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getChatBotName' should exist in the ChatBot class", e);
-        }
-    }
+13. **`testGetNumResponsesGeneratedMethodExists()`:**
+    - **Objective:** Verify that the `getNumResponsesGenerated()` method exists.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method exists.
+    - **Failure Message:** `"Method 'getNumResponsesGenerated' not found in ChatBot Class."`
 
-    /**
-  - Verifies that the 'getNumResponsesGenerated' method exists in the ChatBot
-  - class.
-  -
-  - @throws AssertionError if the method does not exist.
-     */
-    @Test
-    public void testGetNumResponsesGeneratedMethodExists() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("getNumResponsesGenerated");
-            assertNotNull(method);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getNumResponsesGenerated' not found in ChatBot Class.");
-        }
-    }
+14. **`testGetNumResponsesGeneratedIsPublic()`:**
+    - **Objective:** Verify that the `getNumResponsesGenerated()` method is `public`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method has a `public` accessor.
+    - **Failure Message:** `"The 'getNumResponsesGenerated' method should be public in the ChatBot class"`
 
-    /**
-  - Verifies that the 'getNumResponsesGenerated' method is public in the
-  - ChatBot class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testGetNumResponsesGeneratedIsPublic() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("getNumResponsesGenerated");
-            assertTrue(Modifier.isPublic(method.getModifiers()),
-                    "The 'getNumResponsesGenerated' method should be public in the ChatBot class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getNumResponsesGenerated' should exist in the ChatBot class", e);
-        }
-    }
+15. **`testGetNumResponsesGeneratedReturnInt()`:**
+    - **Objective:** Verify that the `getNumResponsesGenerated()` method returns an `int`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method returns an `int`.
+    - **Failure Message:** `"The 'getNumResponsesGenerated' method should return an int"`
 
-    /**
-  - Verifies that the 'getNumResponsesGenerated' method returns an int in the
-  - ChatBot class.
-  -
-  - @throws AssertionError if the return type is not int.
-     */
-    @Test
-    public void testGetNumResponsesGeneratedReturnInt() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("getNumResponsesGenerated");
-            assertEquals(int.class, method.getReturnType(),
-                    "The 'getNumResponsesGenerated' method should return an int");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getNumResponsesGenerated' should exist in the ChatBot class", e);
-        }
-    }
+16. **`testGetTotalNumResponsesGeneratedMethodExists()`:**
+    - **Objective:** Verify that the `getTotalNumResponsesGenerated()` method exists.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method exists.
+    - **Failure Message:** `"Method 'getTotalNumResponsesGenerated' not found in ChatBot Class."`
 
-    /**
-  - Verifies that the 'getTotalNumResponsesGenerated' method exists in the
-  - ChatBot class.
-  -
-  - @throws AssertionError if the method does not exist.
-     */
-    @Test
-    public void testGetTotalNumResponsesGeneratedMethodExists() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("getTotalNumResponsesGenerated");
-            assertNotNull(method);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getTotalNumResponsesGenerated' not found in ChatBot Class.");
-        }
-    }
+17. **`testGetTotalNumResponsesGeneratedReturnInt()`:**
+    - **Objective:** Verify that the `getTotalNumResponsesGenerated()` method returns an `int`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method returns an `int`.
+    - **Failure Message:** `"The 'getTotalNumResponsesGenerated' method should return an int"`
 
-    /**
-  - Verifies that the 'getTotalNumResponsesGenerated' method returns an int
-  - in the ChatBot class.
-  -
-  - @throws AssertionError if the return type is not int.
-     */
-    @Test
-    public void testGetTotalNumResponsesGeneratedReturnInt() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("getTotalNumResponsesGenerated");
-            assertEquals(int.class, method.getReturnType(),
-                    "The 'getTotalNumResponsesGenerated' method should return an int");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getTotalNumResponsesGenerated' should exist in the ChatBot class", e);
-        }
-    }
+18. **`testGetTotalNumResponsesGeneratedIsPublic()`:**
+    - **Objective:** Verify that the 'getTotalNumResponsesGenerated()' method is `public`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method has a `public` accessor.
+    - **Failure Message:** `"The 'getTotalNumResponsesGenerated' method should be public in the ChatBot class"`
 
-    /**
-  - Verifies that the 'getTotalNumResponsesGenerated' method is public in the
-  - ChatBot class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testGetTotalNumResponsesGeneratedIsPublic() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("getTotalNumResponsesGenerated");
-            assertTrue(Modifier.isPublic(method.getModifiers()),
-                    "The 'getTotalNumResponsesGenerated' method should be public in the ChatBot class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getTotalNumResponsesGenerated' should exist in the ChatBot class", e);
-        }
-    }
+19. **`testGetTotalNumMessagesRemainingMethodExists()`:**
+    - **Objective:** - Verify that the `getTotalNumMessagesRemaining()` method exists.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method exists.
+    - **Failure Message:** `"Method 'getTotalNumMessagesRemaining' not found in ChatBot Class."`
 
-    /**
-  - Verifies that the 'getTotalNumMessagesRemaining' method exists in the
-  - ChatBot class.
-  -
-  - @throws AssertionError if the method does not exist.
-     */
-    @Test
-    public void testGetTotalNumMessagesRemainingMethodExists() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("getTotalNumMessagesRemaining");
-            assertNotNull(method);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getTotalNumMessagesRemaining' not found in ChatBot Class.");
-        }
-    }
+20. **`testGetTotalNumMessagesRemainingReturnInt()`:**
+    - **Objective:** Verify that the `getTotalNumMessagesRemaining()` method returns an `int`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method returns an `int`.
+    - **Failure Message:** `"The 'getTotalNumMessagesRemaining' method should return an Int"`
 
-    /**
-  - Verifies that the 'getTotalNumMessagesRemaining' method returns an int in
-  - the ChatBot class.
-  -
-  - @throws AssertionError if the return type is not int.
-     */
-    @Test
-    public void testGetTotalNumMessagesRemainingReturnInt() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("getTotalNumMessagesRemaining");
-            assertEquals(int.class, method.getReturnType(),
-                    "The 'getTotalNumMessagesRemaining' method should return an Int");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getTotalNumMessagesRemaining' should exist in the ChatBot class", e);
-        }
-    }
+21. **`testGetTotalNumMessagesRemainingIsPublic()`:**
+    - **Objective:** Verify that the `getTotalNumResponsesGenerated()` method is `public`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method has a `public` accessor.
+    - **Failure Message:** `"The 'getTotalNumMessagesRemaining' method should be public in the ChatBot class"`
 
-    /**
-  - Verifies that the 'getTotalNumMessagesRemaining' method is public in the
-  - ChatBot class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testGetTotalNumMessagesRemainingIsPublic() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("getTotalNumMessagesRemaining");
-            assertTrue(Modifier.isPublic(method.getModifiers()),
-                    "The 'getTotalNumMessagesRemaining' method should be public in the ChatBot class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getTotalNumMessagesRemaining' should exist in the ChatBot class", e);
-        }
-    }
+22. **`testLimitReachedMethodExists()`:**
+    - **Objective:** - Verify that the `limitReached()` method exists in the `ChatBot` class.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method exists.
+    - **Failure Message:** `"Method 'limitReached' not found in ChatBot Class."`
 
-    /**
-  - Verifies that the 'limitReached' method exists in the ChatBot class.
-  -
-  - @throws AssertionError if the method does not exist.
-     */
-    @Test
-    public void testLimitReachedMethodExists() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("limitReached");
-            assertNotNull(method);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'limitReached' not found in ChatBot Class.");
-        }
-    }
+23. **`testLimitReachedReturnBoolean()`:**
+    - **Objective:** Verify that the `limitReached()` method returns a `boolean`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method returns an `boolean`.
+    - **Failure Message:** `"The 'limitReached' method should return a boolean"`
 
-    /**
-  - Verifies that the 'limitReached' method returns a boolean in the ChatBot
-  - class.
-  -
-  - @throws AssertionError if the return type is not boolean.
-     */
-    @Test
-    public void testLimitReachedReturnBoolean() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("limitReached");
-            assertEquals(boolean.class, method.getReturnType(),
-                    "The 'limitReached' method should return a boolean");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'limitReached' should exist in the ChatBot class", e);
-        }
-    }
+24. **`testLimitReachedIsPublic()`:**
+    - **Objective:** Verify that the `limitReached()` method is public.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method has a `public` accessor.
+    - **Failure Message:** `"The 'limitReached' method should be public in the ChatBot class"`
 
-    /**
-  - Verifies that the 'limitReached' method is public in the ChatBot class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testLimitReachedIsPublic() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("limitReached");
-            assertTrue(Modifier.isPublic(method.getModifiers()),
-                    "The 'limitReached' method should be public in the ChatBot class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'limitReached' should exist in the ChatBot class", e);
-        }
-    }
+25. **`testGenerateResponseMethodExists()`:**
+    - **Objective:** - Verify that the `generateResponse()` method exists.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method exists.
+    - **Failure Message:** `"Method 'generateResponse' not found in ChatBot Class."`
 
-    /**
-  - Verifies that the 'generateResponse' method exists in the ChatBot class.
-  -
-  - @throws AssertionError if the method does not exist.
-     */
-    @Test
-    public void testGenerateResponseMethodExists() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("generateResponse");
-            assertNotNull(method);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'generateResponse' not found in ChatBot Class.");
-        }
-    }
+26. **`testGenerateResponseReturnString()`:**
+    - **Objective:** Verify that the `generateResponse()` method returns a `String`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method returns an `boolean`.
+    - **Failure Message:** `"The 'limitReached' method should return a boolean"`
 
-    /**
-  - Verifies that the 'generateResponse' method returns a String in the
-  - ChatBot class.
-  -
-  - @throws AssertionError if the return type is not String.
-     */
-    @Test
-    public void testGenerateResponseReturnString() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("generateResponse");
-            assertEquals(String.class, method.getReturnType(),
-                    "The 'generateResponse' method should return a boolean");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'generateResponse' should exist in the ChatBot class", e);
-        }
-    }
+27. **`testGenerateResponseIsPublic()`:**
+    - **Objective:** Verify that the `generateResponse()` method is `public`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method has a `public` accessor.
+    - **Failure Message:** `"The 'generateResponse' method should be public in the ChatBot class"`
 
-    /**
-  - Verifies that the 'generateResponse' method is public in the ChatBot
-  - class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testGenerateResponseIsPublic() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("generateResponse");
-            assertTrue(Modifier.isPublic(method.getModifiers()),
-                    "The 'generateResponse' method should be public in the ChatBot class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'generateResponse' should exist in the ChatBot class", e);
-        }
-    }
+28. **`testPromptMethodExists()`:**
+    - **Objective:** Verify that the `prompt()` method exists in the `ChatBot` class.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method exists.
+    - **Failure Message:** `"Method 'prompt' not found in ChatBot Class."`
 
-    /**
-  - Verifies that the 'prompt' method exists in the ChatBot class.
-  -
-  - @throws AssertionError if the method does not exist.
-     */
-    @Test
-    public void testPromptMethodExists() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("prompt", String.class);
-            assertNotNull(method);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'prompt' not found in ChatBot Class.");
-        }
-    }
+29. **`testPromptReturnString()`:**
+    - **Objective:** Verify that the `prompt()` method returns a `String`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method returns a `String`.
+    - **Failure Message:** `"The 'prompt' method should return a boolean"`
+    - **Test Error:** Incorrect return type; incorrect failure message
 
-    /**
-  - Verifies that the 'prompt' method returns a String in the ChatBot class.
-  -
-  - @throws AssertionError if the return type is not String.
-     */
-    @Test
-    public void testPromptReturnString() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("prompt", String.class);
-            assertEquals(String.class, method.getReturnType(),
-                    "The 'prompt' method should return a boolean");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'prompt' should exist in the ChatBot class", e);
-        }
-    }
+30. **`testPromptIsPublic()`:**
+    - **Objective:** Verify that the `prompt()` method is `public`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The method has a `public` accessor.
+    - **Failure Message:** `"The 'prompt' method should be public in the ChatBot class"`
 
+    
     /**
-  - Verifies that the 'prompt' method is public in the ChatBot class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testPromptIsPublic() {
-        try {
-            Method method = chatBotDefault.getClass().getDeclaredMethod("prompt", String.class);
-            assertTrue(Modifier.isPublic(method.getModifiers()),
-                    "The 'prompt' method should be public in the ChatBot class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'prompt' should exist in the ChatBot class", e);
-        }
-    }
-
-    /**
-  - Verifies that the 'toString' method exists in the ChatBot class.
+  - Verify that the 'toString' method exists in the ChatBot class.
   -
   - @throws AssertionError if the method does not exist.
      */
@@ -795,7 +531,7 @@ The [ChatBotTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/
     }
 
     /**
-  - Verifies that the 'toString' method returns a String in the ChatBot
+  - Verify that the 'toString' method returns a String in the ChatBot
   - class.
   -
   - @throws AssertionError if the return type is not String.
@@ -812,7 +548,7 @@ The [ChatBotTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/
     }
 
     /**
-  - Verifies that the 'toString' method is public in the ChatBot class.
+  - Verify that the 'toString' method is public in the ChatBot class.
   -
   - @throws AssertionError if the method is not public.
      */
@@ -829,7 +565,7 @@ The [ChatBotTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/
 
     // -- FUNCTIONALITY TESTS --
     /**
-  - Verifies that the default constructor initializes the ChatBot name
+  - Verify that the default constructor initializes the ChatBot name
   - properly.
      */
     @Test
@@ -839,7 +575,7 @@ The [ChatBotTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/
     }
 
     /**
-  - Verifies that the custom constructor initializes the ChatBot name
+  - Verify that the custom constructor initializes the ChatBot name
   - properly with a custom LLM code.
      */
     @Test
@@ -849,7 +585,7 @@ The [ChatBotTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/
     }
 
     /**
-  - Verifies that the 'getChatBotName' method returns the expected ChatBot
+  - Verify that the 'getChatBotName' method returns the expected ChatBot
   - name.
      */
     @Test
@@ -858,7 +594,7 @@ The [ChatBotTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/
     }
 
     /**
-  - Verifies that the 'getNumResponsesGenerated' method returns 0 initially
+  - Verify that the 'getNumResponsesGenerated' method returns 0 initially
   - for the default ChatBot.
      */
     @Test
@@ -867,7 +603,7 @@ The [ChatBotTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/
     }
 
     /**
-  - Verifies that the static message limit is set to 10 for the default
+  - Verify that the static message limit is set to 10 for the default
   - ChatBot.
      */
     @Test
@@ -876,7 +612,7 @@ The [ChatBotTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/
     }
 
     /**
-  - Verifies that the 'limitReached' method correctly identifies when the
+  - Verify that the 'limitReached' method correctly identifies when the
   - message limit has been reached.
      */
     @Test
@@ -888,7 +624,7 @@ The [ChatBotTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/
     }
 
     /**
-  - Verifies that the ChatBot returns the correct message when the limit is
+  - Verify that the ChatBot returns the correct message when the limit is
   - reached.
      */
     @Test
@@ -901,7 +637,7 @@ The [ChatBotTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/
     }
 
     /**
-  - Verifies that the 'toString' method returns the correct string
+  - Verify that the 'toString' method returns the correct string
   - representation of the ChatBot.
      */
     @Test
