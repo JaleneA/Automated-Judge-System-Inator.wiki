@@ -82,7 +82,7 @@ This page lists the key resources, tools, and documentation that were used or in
 
 - Mr. Keshan Moosai - For his reassurance and well wishes.
 
-- My mom - For looking out for my mental and physical health.
+- My Mom - For looking out for my mental and physical health.
 
 ### Skyler
 
