@@ -40,14 +40,13 @@ This project was created by:
 
 - **Jalene Armstrong**
   - Project Lead
-  - Programming Team
+  - Main Programmer
 - **Renaldo Walker**
-  - Programming Team
-  - Test Case Writer
+  - Structural Test Case Writer
 - **Daniel Young**
-  - Video Presentation Team
+  - Video Presentation
 - **Zainab Allaham**
-  - Video Presentation Team
+  - Video Presentation
 - **Skyler Almarales**
   - Documentation
 
