@@ -30,7 +30,7 @@ This project includes:
 ## Where to Start
 
 - If you're new, begin with the [Getting Started](Getting-Started) page for setup instructions.
-- Already familiar? Dive into the [Features](Features) section to see what this project offers.
+- Already familiar? Dive into the [Usage](Usage) section to see what this project offers.
 
 ---
 
