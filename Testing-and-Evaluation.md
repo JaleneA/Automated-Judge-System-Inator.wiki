@@ -2,724 +2,313 @@
 
 ## Project Tests
 
-### SystemEvaluation Class
+### SystemEvaluation.java
 
-The `SystemEvaluation` class contains tests to validate the structure, existence, and integrity of files and directories related to student submissions and results. These tests ensure that the project complies with its expected file organization and content requirements.
+The [SystemEvaluation](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/test/java/SystemEvaluation.java) class contains eight (8) tests to validate the structure, existence, and integrity of files and directories related to student submissions and results. These tests ensure that the project complies with its expected file organization and content requirements.
 
-1. **`testNoSubmissionsFolderExists`:**
+Tests were written by [@jalenearmstrong](https://github.com/JaleneA)
+
+1. **`testNoSubmissionsFolderExists()`:**
     - **Objective:** Verify that the `submissions` folder does not exist in the root directory.
     - **Details:**
-        - **Input:** The `submissions` directory.
+        - **Input:** The `submissions` folder.
         - **Expected Result:** The `submissions` folder does not exist.
     - **Failure Message:** `"The 'submissions' folder should not exist in the root directory."`
 
-2. **`testNoStudentsFolderExists`:**
+2. **`testNoStudentsFolderExists()`:**
     - **Objective:** Verify that the `students` folder does not exist in the root directory.
     - **Details:**
-        - **Input:** The `students` directory.
+        - **Input:** The `students` folder.
         - **Expected Result:** The `students` folder does not exist.
     - **Failure Message:** `"The 'students' folder should not exist in the root directory."`
 
-3. **`testIgnoreSubmissionFileExists`:**
+3. **`testIgnoreSubmissionFileExists()`:**
     - **Objective:** Verify that the `ignored-submissions.txt` file exists in the `src/student-results` directory.
     - **Details:**
         - **Input:** The `ignored-submissions.txt` file
         - **Expected Result:** The `ignored-submissions.txt` file exists.
     - **Failure Message:** `"The 'ignore-submission.txt' file should be present in 'src/student-results'."`
 
-4. **`testSkippedSubmissionsFileExists`:**
+4. **`testSkippedSubmissionsFileExists()`:**
     - **Objective:** Verify that the `skipped-submissions.txt` file exists in the 'src/student-results' directory.
     - **Details:**
         - **Input:** The `skipped-submissions.txt` file.
         - **Expected Result:** The `skipped-submissions.txt` file exists.
     - **Failure Message:** `"The 'skipped-submissions.txt' file should be present in 'src/student-results'."`
 
-5. **`testStudentResultsFolderExists`:**
+5. **`testStudentResultsFolderExists()`:**
     - **Objective:** Verify that the `student-results` directory exists in the specified path.
     - **Details:**
         - **Input:** The `student-results` directory.
         - **Expected Result:** The `student-results` directory exists.
     - **Failure Message:** `"The student-results directory should exist."`
 
-6. **`testStudentPdfFilesExist`:**
+6. **`testStudentPdfFilesExist()`:**
     - **Objective:** Verify that at least one (1) PDF file exists in the `student-results` directory.
     - **Details:**
         - **Input:** The `student-results` directory.
         - **Expected Result:** At least one (1) PDF exists.
     - **Failure Message:** `"At least one PDF file should be created in the student-results directory."`
 
-7. **`testIsPdfFile`:**
+7. **`testIsPdfFile()`:**
     - **Objective:** Verify that all files in the `student-results` directory are PDF files (i.e., have a `.pdf` extension).
     - **Details:**
         - **Input:** The files in the `student-results` directory.
         - **Expected Result:** All files have a `.pdf` extension.
     - **Failure Message:** `"The generated file should have a .pdf extension."`
 
-8. **`testStudentPdfFilesAreNotEmpty`:**
+8. **`testStudentPdfFilesAreNotEmpty()`:**
     - **Objective:** Verify that the generated PDF files in the 'student-results' directory are not empty.
     - **Details:**
         - **Input:** The files in the `student-results` directory.
         - **Expected Result:** The files are not empty.
     - **Failure Message:** `"The generated PDF file should not be empty."`
 
+---
+
 ## Submission Tests
 
-### ChatBotGenerator
+### ChatBotGeneratorTest.java
 
-package testclasses;
+The [ChatBotGeneratorTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/testclasses/ChatBotGeneratorTest.java) class contains ten (10) tests, comprising 7 functionality tests and 3 structural tests. It is designed to verify the correct behaviour and structure of the [ChatBotGeneratorProxy](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/proxy/ChatBotGeneratorProxy.java) class which serves as a proxy for the [ChatBotGeneratorService](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/proxy/service/ChatBotGeneratorService.java).
 
-import java.lang.reflect.Method;
-import java.lang.reflect.Modifier;
+- [@jalenearmstrong](https://github.com/JaleneA) is responsible for functionality tests and a modified structural test for proxy environment.
+- [@ronaldowalker](https://github.com/ronaldowalker/) is responsible for structural tests.
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertNotNull;
-import static org.junit.jupiter.api.Assertions.assertTrue;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
+1. **`testGenerateChatBotLLMMethodExists()`:**
+    - **Objective:** Verify that the `generateChatBotLLM()` method exists in the `ChatBotGeneratorProxy` class.
+    - **Details:**
+        - **Input:** The `ChatBotGeneratorProxy` class.
+        - **Expected Result:** The `generateChatBotLLM()` method with an `int` parameter exists.
+    - **Failure Message:** `"Method 'generateChatBotLLM' with int parameter not found in ChatBotGenerator Class."`
 
-import proxy.ChatBotGeneratorProxy;
-import proxy.service.ChatBotGeneratorService;
+2. **`testGenerateChatBotLLMIsPublic()`:**
+    - **Objective:** Verify that the `generateChatBotLLM()` method is public in the `ChatBotGeneratorProxy` class.
+    - **Details:**
+        - **Input:** The `ChatBotGeneratorProxy` class.
+        - **Expected Result:** The `generateChatBotLLM()` method is `public`.
+    - **Failure Message:** `"The 'generateChatBotLLM' method should be public in the ChatBotGenerator class."`
 
-/**
+3. **`testGenerateChatBotLLMReturnString()`:**
+    - **Objective:** Verify that the `generateChatBotLLM` method returns a `String` in the `ChatBotGeneratorProxy` class.
+    - **Details:**
+        - **Input:** The `generateChatBotLLM()` method.
+        - **Expected Result:** The method returns a `String`.
+    - **Failure Message:** `"The 'generateChatBotLLM' method should return a String."`
 
-- Test suite for {@link ChatBotGeneratorProxy} which implements
-- {@link ChatBotGeneratorService}.
-- <p>
-- This test suite contains 10 tests, comprising 7 functionality tests and 3
-- structural tests. It is designed to verify the correct behavior and structure
-- of the {@code ChatBotGenerator} class within the proxy environment.
-- <ul>
-- <li><a href=https://github.com/JaleneA>jalenearmstrong</a> is responsible for
-- functionality tests and a modified structural test for proxy
-- environment.</li>
-- <li><a href=https://github.com/ronaldowalker/>ronaldowalker</a> is
-- responsible for structural tests.</li>
-- </ul>
--
-- @author jalenearmstrong
-- @author ronaldowalker
-- @see ChatBotGeneratorProxy
-- @see ChatBotGeneratorService
- */
-public class ChatBotGeneratorTest {
+4. **`testGenerateChatBotLLMDefault()`:**
+    - **Objective:** Verify the default behaviour of the `generateChatBotLLM()` method with LLM code `0`.
+    - **Details:**
+        - **Input:** LLM code = `0`
+        - **Expected Result:** Name = `"ChatGPT-3.5"`
+    - **Failure Message:** `"Expected default bot name for LLM code 0."`
 
-    // -- CLASS VARIABLES --
-    private static ChatBotGeneratorService chatBotGenerator;
+5. **`testGenerateChatBotLLMLLaMa()`:**
+    - **Objective:** Verify the behaviour of the `generateChatBotLLM()` method with LLM code `1`.
+    - **Details:**
+        - **Input:** LLM code = `1`
+        - **Expected Result:** Name = `"LLaMa"`
+    - **Failure Message:** `"Expected 'LLaMa' for LLM code 1."`
 
-    // -- BUSINESS LOGIC METHODS --
-    /**
-  - Setup method to initialize the {@link ChatBotGeneratorProxy} before each
-  - test.
-     */
-    @BeforeEach
-    public void setUp() {
-        chatBotGenerator = new ChatBotGeneratorProxy();
-    }
+6. **`testGenerateChatBotLLMMistral7B()`:**
+    - **Objective:** Verify the behaviour of the `generateChatBotLLM()` method with LLM code `2`.
+    - **Details:**
+        - **Input:** LLM code = `2`
+        - **Expected Result:** Name = `"Mistral7B"`
+    - **Failure Message:** `"Expected 'Mistral7B' for LLM code 2."`
 
-    // -- STRUCTURAL TESTS --
-    /**
-  - Tests if the method 'generateChatBotLLM' exists in the
-  - {@link ChatBotGeneratorProxy} class.
-  -
-  - @throws AssertionError if the method does not exist.
-     */
-    @Test
-    public void testGenerateChatBotLLMMethodExists() {
-        try {
-            Method method = chatBotGenerator.getClass().getDeclaredMethod("generateChatBotLLM", int.class);
-            assertNotNull(method);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'generateChatBotLLM' with int parameter not found in ChatBotGenerator Class.");
-        }
-    }
+7. **`testGenerateChatBotLLMBard()`:**
+    - **Objective:** Verify the behaviour of the `generateChatBotLLM()` method with LLM code `3`.
+    - **Details:**
+        - **Input:** LLM code = `3`
+        - **Expected Result:** Name = `"Bard"`
+    - **Failure Message:** `"Expected 'Bard' for LLM code 3."`
 
-    /**
-  - Tests if the 'generateChatBotLLM' method is public in the
-  - {@link ChatBotGeneratorProxy} class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testGenerateChatBotLLMIsPublic() {
-        try {
-            Method method = chatBotGenerator.getClass().getDeclaredMethod("generateChatBotLLM", int.class);
-            assertTrue(Modifier.isPublic(method.getModifiers()),
-                    "The 'generateChatBotLLM' method should be public in the ChatBotGenerator class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Field 'generateChatBotLLM' should exist in the ChatBotGenerator class", e);
-        }
-    }
+8. **`generateChatBotLLMClaude()`:**
+    - **Objective:** Verify the behaviour of the `generateChatBotLLM()` method with LLM code `4`.
+    - **Details:**
+        - **Input:** LLM code = `4`
+        - **Expected Result:** Name = `"Claude"`
+    - **Failure Message:** `"Expected 'Claude' for LLM code 4."`
 
-    /**
-  - Tests if the 'generateChatBotLLM' method returns a String in the
-  - {@link ChatBotGeneratorProxy} class.
-  -
-  - @throws AssertionError if the method does not return a String.
-     */
-    @Test
-    public void testGenerateChatBotLLMReturnString() {
-        try {
-            Method method = chatBotGenerator.getClass().getDeclaredMethod("generateChatBotLLM", int.class);
-            assertEquals(String.class, method.getReturnType(),
-                    "The 'generateChatBotLLM' method should return a String");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'generateChatBotLLM' should exist in the ChatBotGenerator class", e);
-        }
-    }
+9. **`testGenerateChatBotLLMSolar()`:**
+    - **Objective:** Verify the behaviour of the `generateChatBotLLM()` method with LLM code `5`.
+    - **Details:**
+        - **Input:** LLM code = `5`
+        - **Expected Result:** Name = `"Solar"`
+    - **Failure Message:** `"Expected 'Solar' for LLM code 5."`
 
-    // -- FUNCTIONALITY TESTS --
-    /**
-  - Tests the default behavior of 'generateChatBotLLM' with LLM code 0, which
-  - should return "ChatGPT-3.5".
-     */
-    @Test
-    public void testGenerateChatBotLLMDefault() {
-        String expected = "ChatGPT-3.5";
-        String actual = chatBotGenerator.generateChatBotLLM(0);
-        assertEquals(expected, actual, "Expected default bot name for LLM code 0.");
-    }
+10. **`testGenerateChatBotLLMInvalidCode()`:**
+    - **Objective:** Verify the behaviour of the `generateChatBotLLM()` method with an invalid LLM code.
+    - **Details:**
+        - **Input:** LLM code = `-1`
+        - **Expected Result:** Name = `"ChatGPT-3.5"`
+    - **Failure Message:** `"Expected default bot name for an invalid LLM code."`
 
-    /**
-  - Tests the behavior of 'generateChatBotLLM' with LLM code 1, which should
-  - return "LLaMa".
-     */
-    @Test
-    public void testGenerateChatBotLLMLLaMa() {
-        String expected = "LLaMa";
-        String actual = chatBotGenerator.generateChatBotLLM(1);
-        assertEquals(expected, actual, "Expected 'LLaMa' for LLM code 1.");
-    }
+---
 
-    /**
-  - Tests the behavior of 'generateChatBotLLM' with LLM code 2, which should
-  - return "Mistral7B".
-     */
-    @Test
-    public void testGenerateChatBotLLMMistral7B() {
-        String expected = "Mistral7B";
-        String actual = chatBotGenerator.generateChatBotLLM(2);
-        assertEquals(expected, actual, "Expected 'Mistral7B' for LLM code 2.");
-    }
+### ChatBotPlatformTest.java
 
-    /**
-  - Tests the behavior of 'generateChatBotLLM' with LLM code 3, which should
-  - return "Bard".
-     */
-    @Test
-    public void testGenerateChatBotLLMBard() {
-        String expected = "Bard";
-        String actual = chatBotGenerator.generateChatBotLLM(3);
-        assertEquals(expected, actual, "Expected 'Bard' for LLM code 3.");
-    }
+The [ChatBotPlatformTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/testclasses/ChatBotPlatformTest.java) class contains fourteen (14) tests, comprising 11 functionality tests and 3 structural tests. It is designed to verify the correct behaviour and structure of the [ChatBotPlatformProxy](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/proxy/ChatBotPlatformProxy.java) class which serves as a proxy for the [ChatBotPlatformService](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/proxy/service/ChatBotPlatformService.java).
 
-    /**
-  - Tests the behavior of 'generateChatBotLLM' with LLM code 4, which should
-  - return "Claude".
-     */
-    @Test
-    public void testGenerateChatBotLLMClaude() {
-        String expected = "Claude";
-        String actual = chatBotGenerator.generateChatBotLLM(4);
-        assertEquals(expected, actual, "Expected 'Claude' for LLM code 4.");
-    }
+- [@jalenearmstrong](https://github.com/JaleneA) is responsible for functionality tests and a modified structural test for proxy environment.
+- [@ronaldowalker](https://github.com/ronaldowalker/) is responsible for structural tests.
 
-    /**
-  - Tests the behavior of 'generateChatBotLLM' with LLM code 5, which should
-  - return "Solar".
-     */
-    @Test
-    public void testGenerateChatBotLLMSolar() {
-        String expected = "Solar";
-        String actual = chatBotGenerator.generateChatBotLLM(5);
-        assertEquals(expected, actual, "Expected 'Solar' for LLM code 5.");
-    }
+1. **`testChatBotPlatformConstructorExists()`:**
+    - **Objective:** Verify the existence of the `ChatBotPlatformProxy()` constructor.
+    - **Details:**
+        - **Input:** The `ChatBotPlatformProxy` class.
+        - **Expected Result:** A default constructor is present.
+    - **Failure Message:** `"Constructor 'ChatBotPlatform()' does not exist in the ChatBotPlatform class."`
 
-    /**
-  - Tests the behavior of 'generateChatBotLLM' with an invalid LLM code,
-  - which should return the default value "ChatGPT-3.5".
-     */
-    @Test
-    public void testGenerateChatBotLLMInvalidCode() {
-        String expected = "ChatGPT-3.5";
-        String actual = chatBotGenerator.generateChatBotLLM(-1);
-        assertEquals(expected, actual, "Expected default bot name for an invalid LLM code.");
-    }
-}
+2. **`testChatBotPlatformConstructorIsPublic()`:**
+    - **Objective:** Verify that the `ChatBotPlatformProxy()` constructor is `public`.
+    - **Details:**
+        - **Input:** The `ChatBotPlatformProxy` class.
+        - **Expected Result:** Constructor is accessible with a `public` modifier.
+    - **Failure Message:** `"The 'ChatBotPlatform' constructor should be public in the ChatBotPlatform class."`
 
-### ChatBotPlatform
+3. **`testAddChatBotMethodExists()`:**
+    - **Objective:** Verify the existence of the `addChatBot()` method with an `int` parameter.
+    - **Details:**
+        - **Input:** The `ChatBotPlatformProxy` class.
+        - **Expected Result:** Method `addChatBot()` exists with an `int` parameter.
+    - **Failure Message:** `"Method 'addChatBot' not found in ChatBotPlatform Class."`
 
-package testclasses;
+4. **`testAddChatBotIsPublic()`:**
+    - **Objective:** Verify that the `addChatBot()` method is `public`.
+    - **Details:**
+        - **Input:** The `ChatBotPlatformProxy` class.
+        - **Expected Result:** Method is accessible with a `public` modifier.
+    - **Failure Message:** `"The 'addChatBot' method should be public in the ChatBotPlatform class."`
 
-import java.lang.reflect.Constructor;
-import java.lang.reflect.Method;
-import java.lang.reflect.Modifier;
+5. **`testAddChatBotReturnBoolean()`:**
+    - **Objective:** Verify that the `addChatBot()` method returns a `boolean`.
+    - **Details:**
+        - **Input:** The `ChatBotPlatformProxy` class.
+        - **Expected Result:** Method returns a `boolean`.
+    - **Failure Message:** `"The 'addChatBot' method should return a boolean."`
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertNotNull;
-import static org.junit.jupiter.api.Assertions.assertTrue;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
+6. **`testGetChatBotListMethodExists()`:**
+    - **Objective:** Verify the existence of the `getChatBotList()` method.
+    - **Details:**
+        - **Input:** The `ChatBotPlatformProxy` class.
+        - **Expected Result:** Method `getChatBotList()` exists.
+    - **Failure Message:** `"Method 'getChatBotList' not found in ChatBotPlatform Class."`
 
-import proxy.ChatBotPlatformProxy;
-import proxy.service.ChatBotPlatformService;
+7. **`testGetChatBotListIsPublic()`:**
+    - **Objective:** Verify that the method `getChatBotList()` is `public`.
+    - **Details:**
+        - **Input:** The `ChatBotPlatformProxy` class.
+        - **Expected Result:** Method is accessible with a `public` modifier.
+    - **Failure Message:** `"The 'getChatBotList' method should be public in the ChatBotPlatform class."`
 
-/**
+8. **`testGetChatBotListReturnString()`:**
+    - **Objective:** Verify that the `getChatBotList()` method returns a `String`.
+    - **Details:**
+        - **Input:** The `ChatBotPlatformProxy` class.
+        - **Expected Result:** Method returns a `String`.
+    - **Failure Message:** `"The 'getChatBotList' method should return a string."`
 
-- Test suite for {@link ChatBotPlatformProxy} which implements
-- {@link ChatBotPlatformService}.
-- <p>
-- This test suite contains 14 tests, consisting of 3 functionality tests and 11
-- structural tests. It is designed to verify the correct behavior and structure
-- of the {@code ChatBotPlatform} class within the proxy environment.
-- <ul>
-- <li><a href=https://github.com/JaleneA>jalenearmstrong</a> is responsible for
-- functionality tests and a modified structural test for proxy
-- environment.</li>
-- <li><a href=https://github.com/ronaldowalker/>ronaldowalker</a> is
-- responsible for structural tests.</li>
-- </ul>
--
-- @author jalenearmstrong
-- @author ronaldowalker
-- @see ChatBotPlatformProxy
-- @see ChatBotPlatformService
- */
-public class ChatBotPlatformTest {
+9. **`testInteractWithBotMethodExists()`:**
+    - **Objective:** Verify the existence of the `interactWithBot()` method with `int` and `String` parameters.
+    - **Details:**
+        - **Input:** The `ChatBotPlatformProxy` class.
+        - **Expected Result:** Method `interactWithBot()` exists with `int` and `String` parameters.
+    - **Failure Message:** `"Method 'interactWithBot' not found in ChatBotPlatform Class."`
 
-    // -- INSTANCE VARIABLES --
-    private ChatBotPlatformService chatBotPlatform;
+10. **`testInteractWithBotIsPublic()`:**
+    - **Objective:** Verify that the `interactWithBot()` method is `public`.
+    - **Details:**
+        - **Input:** The `ChatBotPlatformProxy` class.
+        - **Expected Result:** Method is accessible with a `public` modifier.
+    - **Failure Message:** `"The 'interactWithBot' method should be public in the ChatBotPlatform class."`
 
-    // -- BUSINESS LOGIC METHODS --
-    /**
-  - Setup method to initialize the {@link ChatBotPlatformProxy} before each
-  - test.
-     */
-    @BeforeEach
-    public void setUp() {
-        chatBotPlatform = new ChatBotPlatformProxy();
-    }
+11. **`testInteractWithBotReturnString()`**
+    - **Objective:** Verify that the `interactWithBot()`method returns a `String`.
+    - **Details:**
+        - **Input:** The `ChatBotPlatformProxy` class.
+        - **Expected Result:** Method returns a `String`.
+    - **Failure Message:** `"The 'interactWithBot' method should return a string."`
 
-    // -- STRUCTURAL TESTS --
-    /**
-  - Tests if the constructor 'ChatBotPlatform()' exists in the
-  - {@code ChatBotPlatformProxy} class.
-  -
-  - @throws AssertionError if the method does not exist.
-     */
-    @Test
-    public void testChatBotPlatformConstructorExists() {
-        try {
-            Constructor<?> constructor = chatBotPlatform.getClass().getDeclaredConstructor();
-            assertNotNull(constructor);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Constructor 'ChatBotPlatform()' does not exist in the ChatBotPlatform class");
-        }
-    }
+12. **`testGetChatBotList()`**
+    - **Objective:** Verify the behaviour of `getChatBotList()` after adding chatbots.
+    - **Details:**
+        - **Setup:** Add chatbots with codes `1` and `2` using `addChatBot()`.
+        - **Input:** Call `getChatBotList()` after adding bots.
+        - **Expected Result:** A non-`null` string containing ``"Your ChatBots"`` as a header.
+    - **Failure Message:**
+        - `"ChatBot list should not be null."`
+        - `"ChatBot list should contain 'Your ChatBots' header."`
 
-    /**
-  - Tests if the constructor 'ChatBotPlatform()' is public in the
-  - {@link ChatBotPlatformProxy} class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testChatBotPlatformConstructorIsPublic() {
-        try {
-            Constructor<?> constructor = chatBotPlatform.getClass().getDeclaredConstructor();
-            assertTrue(Modifier.isPublic(constructor.getModifiers()),
-                    "The 'ChatBotPlatform' constructor should be public in the ChatBotPlatform class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Constructor 'ChatBotPlatform()' does not exist in the ChatBotPlatform class", e);
-        }
-    }
+13. **`testInteractWithValidBot()`**
+    - **Objective:** Verify interaction with a *valid* chatbot after adding it.
+    - **Details:**
+        - **Setup:** Add a bot using `addChatBot(1)`.
+        - **Input:** Call `interactWithBot(0, "Hello")`.
+        - **Expected Result:** A non-`null` response string.
+    - **Failure Message:** `"Response should not be null."`
 
-    /**
-  - Tests if the 'addChatBot' method exists in the
-  - {@link ChatBotPlatformProxy} class.
-  -
-  - @throws AssertionError if the method does not exist
-     */
-    @Test
-    public void testAddChatBotMethodExists() {
-        try {
-            Method method = chatBotPlatform.getClass().getDeclaredMethod("addChatBot", int.class);
-            assertNotNull(method);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'addChatBot' not found in ChatBotPlatform Class.");
-        }
-    }
+14. **`testInteractWithInvalidBot()`**
+    - **Objective:** Verify interaction with an *invalid* chatbot.
+    - **Details:**
+        - **Setup:** Do not add any bots.
+        - **Input:** Call `interactWithBot(0, "Hello")`.
+        - **Expected Result:** Returns `"Incorrect Bot Number (0) Selected. Try Again."`
+    - **Failure Message:** `"Should indicate invalid bot number."`
 
-    /**
-  - Tests if the 'addChatBot' method is public in the
-  - {@link ChatBotPlatformProxy} class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testAddChatBotIsPublic() {
-        try {
-            Method method = chatBotPlatform.getClass().getDeclaredMethod("addChatBot", int.class);
-            assertTrue(Modifier.isPublic(method.getModifiers()),
-                    "The 'addChatBot' method should be public in the ChatBotPlatform class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'addChatBot' should exist in the ChatBotPlatform class", e);
-        }
-    }
-
-    /**
-  - Tests if the 'addChatBot' method returns a boolean in the
-  - {@link ChatBotPlatformProxy} class.
-  -
-  - @throws AssertionError if the method does not return a boolean.
-     */
-    @Test
-    public void testAddChatBotReturnBoolean() {
-        try {
-            Method method = chatBotPlatform.getClass().getDeclaredMethod("addChatBot", int.class);
-            assertEquals(boolean.class, method.getReturnType(),
-                    "The 'addChatBot' method should return a boolean");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'addChatBot' should exist in the ChatBotPlatform class", e);
-        }
-    }
-
-    /**
-  - Tests if the 'getChatBotList' method exists in the
-  - {@link ChatBotPlatformProxy} class.
-  -
-  - @throws AssertionError if the method does not exist.
-     */
-    @Test
-    public void testGetChatBotListMethodExists() {
-        try {
-            Method method = chatBotPlatform.getClass().getDeclaredMethod("getChatBotList");
-            assertNotNull(method);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getChatBotList' not found in ChatBotPlatform Class.");
-        }
-    }
-
-    /**
-  - Tests if the 'getChatBotList' method is public in the
-  - {@link ChatBotPlatformProxy} class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testGetChatBotListIsPublic() {
-        try {
-            Method method = chatBotPlatform.getClass().getDeclaredMethod("getChatBotList");
-            assertTrue(Modifier.isPublic(method.getModifiers()),
-                    "The 'getChatBotList' method should be public in the ChatBotPlatform class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getChatBotList' should exist in the ChatBotPlatform class", e);
-        }
-    }
-
-    /**
-  - Tests if the 'getChatBotList' method returns a String in the
-  - {@link ChatBotPlatformProxy} class.
-  -
-  - @throws AssertionError if the method does not return a String.
-     */
-    @Test
-    public void testGetChatBotListReturnString() {
-        try {
-            Method method = chatBotPlatform.getClass().getDeclaredMethod("getChatBotList");
-            assertEquals(String.class, method.getReturnType(),
-                    "The 'getChatBotList' method should return a string");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'getChatBotList' should exist in the ChatBotPlatform class", e);
-        }
-    }
-
-    /**
-  - Tests if the 'interactWithBot' method exists in the
-  - {@link ChatBotPlatformProxy} class.
-  -
-  - @throws AssertionError if the method does not exist.
-     */
-    @Test
-    public void testInteractWithBotMethodExists() {
-        try {
-            Method method = chatBotPlatform.getClass().getDeclaredMethod("interactWithBot", int.class, String.class);
-            assertNotNull(method);
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'interactWithBot' not found in ChatBotPlatform Class.");
-        }
-    }
-
-    /**
-  - Tests if the 'interactWithBot' method is public in the
-  - {@link ChatBotPlatformProxy} class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testInteractWithBotIsPublic() {
-        try {
-            Method method = chatBotPlatform.getClass().getDeclaredMethod("interactWithBot", int.class, String.class);
-            assertTrue(Modifier.isPublic(method.getModifiers()),
-                    "The 'interactWithBot' method should be public in the ChatBotPlatform class");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'interactWithBot' should exist in the ChatBotPlatform class", e);
-        }
-    }
-
-    /**
-  - Tests if the 'interactWithBot' method returns a String in the
-  - {@link ChatBotPlatformProxy} class.
-  -
-  - @throws AssertionError if the method does not return a String.
-     */
-    @Test
-    public void testInteractWithBotReturnString() {
-        try {
-            Method method = chatBotPlatform.getClass().getDeclaredMethod("interactWithBot", int.class, String.class);
-            assertEquals(String.class, method.getReturnType(),
-                    "The 'interactWithBot' method should return a string");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'interactWithBot' should exist in the ChatBotPlatform class", e);
-        }
-    }
-
-    // -- FUNCTIONALITY TESTS --
-    /**
-  - Tests the behavior of 'getChatBotList' method after adding chatbots with
-  - codes 1 and 2.
-     */
-    @Test
-    public void testGetChatBotList() {
-        chatBotPlatform.addChatBot(1);
-        chatBotPlatform.addChatBot(2);
-
-        String chatBotList = chatBotPlatform.getChatBotList();
-
-        assertNotNull(chatBotList, "ChatBot list should not be null.");
-        assertTrue(chatBotList.contains("Your ChatBots"), "ChatBot list should contain 'Your ChatBots' header.");
-    }
-
-    /**
-  - Tests the interaction with a valid bot after it has been added to the
-  - platform.
-     */
-    @Test
-    public void testInteractWithValidBot() {
-        chatBotPlatform.addChatBot(1);
-        String response = chatBotPlatform.interactWithBot(0, "Hello");
-        assertNotNull(response, "Response should not be null");
-    }
-
-    /**
-  - Tests the interaction with an invalid bot, expecting an error message.
-     */
-    @Test
-    public void testInteractWithInvalidBot() {
-        String response = chatBotPlatform.interactWithBot(0, "Hello");
-        assertEquals("Incorrect Bot Number (0) Selected. Try Again.", response, "Should indicate invalid bot number.");
-    }
-}
+---
 
 ### ChatBotSimulation
 
-package testclasses;
+The [ChatBotSimulationTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/testclasses/ChatBotSimulationTest.java) class contains four (4) structural tests. It is designed to verify the correct behaviour and structure of the [ChatBotSimulationProxy](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/proxy/ChatBotSimulationProxy.java) class which serves as a proxy for the [ChatBotSimulationService](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/proxy/service/ChatBotSimulationService.java).
 
-import java.lang.reflect.Method;
-import java.lang.reflect.Modifier;
+- [@jalenearmstrong](https://github.com/JaleneA) is responsible for a modified structural test for the proxy environment.
+- [@ronaldowalker](https://github.com/ronaldowalker/) is responsible for structural tests.
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertNotNull;
-import static org.junit.jupiter.api.Assertions.assertTrue;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
+1. **`testMainMethodExists()`**
+    - **Objective:** Verify the existence of the 'main()' method in the `ChatBotSimulation` class.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBotSimulation` class via the `ChatBotSimulationProxy`.
+        - **Expected Result:** The `main()` method is present and declared in the class.
+    - **Failure Message:** `"Method 'main' not found in ChatBotSimulation Class."`
 
-import proxy.ChatBotSimulationProxy;
-import proxy.service.ChatBotSimulationService;
+2. **`testMainIsPublic()`**
+    - **Objective:** Verify that the `main()` method is `public`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBotSimulation` class via the `ChatBotSimulationProxy`.
+        - **Expected Result:** The `main` method is accessible with a `public` modifier.
+    - **Failure Message:** `"The 'main' method should be public in ChatBotSimulation."`
 
-/**
+3. **`testMainIsStatic()`**
+    - **Objective:** Verify that the `main()` method is `static`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBotSimulation` class via the `ChatBotSimulationProxy`.
+        - **Expected Result:** The `main` method is declared as `static`.
+    - **Failure Message:** `"The 'main' method should be static in ChatBotSimulation."`
 
-- Test suite for {@link ChatBotSimulationProxy} which implements
-- {@link ChatBotSimulationService}.
-- <p>
-- This test suite contains 4 structural tests to validate the correct structure
-- and behavior of the {@code ChatBotSimulation} class within the proxy
-- environment.
-- <ul>
-- <li><a href=https://github.com/JaleneA>jalenearmstrong</a> is responsible for
-- the modified structural test for proxy environment.</li>
-- <li><a href=https://github.com/ronaldowalker/>ronaldowalker</a> is
-- responsible for structural tests.</li>
-- </ul>
--
-- @author jalenearmstrong
-- @author ronaldowalker
-- @see ChatBotSimulationProxy
-- @see ChatBotSimulationService
- */
-public class ChatBotSimulationTest {
+4. **`testMainReturnsVoid()`**
+    - **Objective:** Verify that the `main()` method returns `void`.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBotSimulation` class via the `ChatBotSimulationProxy`.
+        - **Expected Result:** The `main` method has a `void` return type.
+    - **Failure Message:** `"The 'main' method should return void in ChatBotSimulation."`
 
-    // -- CLASS VARIABLES --
-    private static ChatBotSimulationService chatBotSimulation;
-
-    // -- BUSINESS LOGIC METHODS --
-    /**
-  - Setup method to initialize the {@link ChatBotSimulationProxy} and call
-  - the main method before each test.
-     */
-    @BeforeEach
-    public void setUp() {
-        chatBotSimulation = new ChatBotSimulationProxy();
-        chatBotSimulation.main();
-    }
-
-    // -- STRUCTURAL TESTS --
-    /**
-  - Tests if the 'main' method exists in the {@code ChatBotSimulation} class.
-  -
-  - @throws AssertionError is the method does not exist.
-     */
-    @Test
-    public void testMainMethodExists() {
-        try {
-            Class<?> chatBotSimulationClass = ((ChatBotSimulationProxy) chatBotSimulation).getChatBotSimulationClass();
-            Method method = chatBotSimulationClass.getDeclaredMethod("main", String[].class);
-            assertNotNull(method, "The 'main' method should exist in ChatBotSimulation class.");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'main' not found in ChatBotSimulation Class.", e);
-        }
-    }
-
-    /**
-  - Tests if the 'main' method is public in the {@code ChatBotSimulation}
-  - class.
-  -
-  - @throws AssertionError if the method is not public.
-     */
-    @Test
-    public void testMainIsPublic() {
-        try {
-            Class<?> chatBotSimulationClass = ((ChatBotSimulationProxy) chatBotSimulation).getChatBotSimulationClass();
-            Method method = chatBotSimulationClass.getDeclaredMethod("main", String[].class);
-            assertTrue(Modifier.isPublic(method.getModifiers()), "The 'main' method should be public in ChatBotSimulation.");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'main' not found in ChatBotSimulation Class.", e);
-        }
-    }
-
-    /**
-  - Tests if the 'main' method is static in the {@code ChatBotSimulation}
-  - class.
-  -
-  - @throws AssertionError if the method is not static.
-     */
-    @Test
-    public void testMainIsStatic() {
-        try {
-            Class<?> chatBotSimulationClass = ((ChatBotSimulationProxy) chatBotSimulation).getChatBotSimulationClass();
-            Method method = chatBotSimulationClass.getDeclaredMethod("main", String[].class);
-            assertTrue(Modifier.isStatic(method.getModifiers()), "The 'main' method should be static in ChatBotSimulation.");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'main' not found in ChatBotSimulation Class.", e);
-        }
-    }
-
-    /**
-  - Tests if the 'main' method returns void in the {@code ChatBotSimulation}
-  - class.
-  -
-  - @throws AssertionError if the method does not return void.
-     */
-    @Test
-    public void testMainReturnsVoid() {
-        try {
-            Class<?> chatBotSimulationClass = ((ChatBotSimulationProxy) chatBotSimulation).getChatBotSimulationClass();
-            Method method = chatBotSimulationClass.getDeclaredMethod("main", String[].class);
-            assertEquals(void.class, method.getReturnType(), "The 'main' method should return void in ChatBotSimulation.");
-        } catch (NoSuchMethodException e) {
-            throw new AssertionError("Method 'main' not found in ChatBotSimulation Class.", e);
-        }
-    }
-}
+---
 
 ### ChatBot
 
-package testclasses;
+The [ChatBotTest](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/testclasses/ChatBotTest.java) class contains fourty-one (41) tests, comprising eight (8) functionality tests and thirty-three (33) structural tests. It is designed to verify the correct behaviour and structure of the [ChatBotProxy](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/proxy/ChatBotProxy.java) class which serves as a proxy for the [ChatBotService](https://github.com/JaleneA/Automated-Judge-System-Inator/blob/main/src/main/java/proxy/service/ChatBotService.java) class.
 
-import java.lang.reflect.Constructor;
-import java.lang.reflect.Field;
-import java.lang.reflect.Method;
-import java.lang.reflect.Modifier;
+- [@jalenearmstrong](https://github.com/JaleneA) is responsible for the functionality tests and a modified structural test for the proxy environment.
+- [@ronaldowalker](https://github.com/ronaldowalker/) is responsible for the structural tests.
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertFalse;
-import static org.junit.jupiter.api.Assertions.assertNotNull;
-import static org.junit.jupiter.api.Assertions.assertTrue;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
-
-import proxy.ChatBotGeneratorProxy;
-import proxy.ChatBotProxy;
-import proxy.service.ChatBotService;
-
-/**
-
-- Test suite for {@link ChatBotProxy} which implements {@link ChatBotService}.
-- <p>
-- This test suite contains 41 tests, comprising 8 functionality tests and 33
-- structural tests. It is designed to verify the correct behavior and structure
-- of the {@code ChatBot} class within the proxy environment.
-- <ul>
-- <li><a href=https://github.com/JaleneA>jalenearmstrong</a> is responsible for
-- functionality tests and a modified structural test for proxy
-- environment.</li>
-- <li><a href=https://github.com/ronaldowalker/>ronaldowalker</a> is
-- responsible for structural tests.</li>
-- </ul>
--
-- @author jalenearmstrong
-- @author ronaldowalker
-- @see ChatBotProxy
-- @see ChatBotService
- */
-public class ChatBotTest {
-
-    // -- INSTANCE VARIABLES --
-    /**
-  - The default ChatBot instance used for testing.
-     */
-    private ChatBotService chatBotDefault;
-    /**
-  - The custom ChatBot instance used for testing.
-     */
-    private ChatBotService chatBotCustom;
-
-    // -- BUSINESS LOGIC METHODS --
-    /**
-  - Setup method to initialize the {@link ChatBotGeneratorProxy} instances
-  - for both the default and custom ChatBot instances before each test.
-     */
-    @BeforeEach
-    public void setUp() {
-        chatBotCustom = new ChatBotProxy(1);
-        chatBotDefault = new ChatBotProxy(0);
-    }
-
-    // -- STRUCTURAL TESTS --
-    /**
-  - Verifies that the 'numResponsesGenerated' field exists in the ChatBot
-  - class.
-  -
-  - @throws AssertionError if the field does not exist.
-     */
-    @Test
-    public void testAttributeNumResponsesGeneratedExists() {
-        try {
-            Field field = chatBotDefault.getClass().getDeclaredField("numResponsesGenerated");
-            assertNotNull(field);
-        } catch (NoSuchFieldException e) {
-            throw new AssertionError("Attribute 'numResponsesGenerated' does not exist in the ChatBot class");
-        }
-    }
+1. **`testAttributeNumResponsesGeneratedExists()`**
+    - **Objective:** Verify that the `numResponsesGenerated` field exists in the `ChatBot` class.
+    - **Details:**
+        - **Setup:** Retrieve the `ChatBot` class via the `ChatBotProxy`.
+        - **Expected Result:** The field exists.
+    - **Failure Messsage:** `"Attribute 'numResponsesGenerated' does not exist in the ChatBot class"`
 
     /**
   - Verifies that the 'numResponsesGenerated' field is of type int.

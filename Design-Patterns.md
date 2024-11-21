@@ -12,8 +12,8 @@ The following patterns were used in this project.
 - [Factory](#factory)
 - [Observer](#observer)
 - [Proxy](#proxy)
-- [Service Locator](Service-Locator)
-- [Template](Template)
+- [Service Locator](#service-locator)
+- [Template](#template)
 
 ## Facade
 
@@ -83,7 +83,7 @@ This code encapsulates the underlying complexity of the extraction process, pres
 
 ## Factory
 
-The TestGradingFactory class implements the Factory pattern, which is responsible for creating different types of grading objects based on the student's class. It abstracts the instantiation logic for various grading classes, allowing for easy expansion and maintenance.
+The `TestGradingFactory` class implements the Factory pattern, which is responsible for creating different types of grading objects based on the student's class. It abstracts the instantiation logic for various grading classes, allowing for easy expansion and maintenance.
 
 ### Purpose (Factory)
 
@@ -92,11 +92,13 @@ The TestGradingFactory class implements the Factory pattern, which is responsibl
 - **Flexibility:** The Factory pattern allows for easy expansion of the system. New grading classes can be added without modifying the rest of the code, simply by updating the factory’s switch statement.
 
 ### Key Responsibilities (Factory)
+
 - **Object Creation:** Create and return instances of different TestGrading subclasses depending on the class name (e.g., ChatBotGeneratorTestGrading, ChatBotTestGrading).
-**Abstraction:** Abstracts away the details of creating specific TestGrading objects, so that the rest of the system can remain unaware of these details.
-**Centralization:** Centralizes the creation logic in one place, making it easier to manage and modify in the future.
+- **Abstraction:** Abstracts away the details of creating specific TestGrading objects, so that the rest of the system can remain unaware of these details.
+- **Centralization:** Centralizes the creation logic in one place, making it easier to manage and modify in the future.
 
 ### Relevant Code (Factory)
+
 Below is a code snippet illustrating how the Factory pattern is applied in the TestGradingFactory class.
 
 ```java
@@ -129,9 +131,10 @@ public class TestGradingFactory {
     }
 }
 ```
+
 This code defines the Factory pattern by creating different types of TestGrading objects based on the className argument. By centralizing object creation, it simplifies the rest of the codebase, which only needs to interact with TestGrading objects.
 
-### Limitations
+### Limitations (Factory)
 
 - Limited Flexibility: While the Factory pattern centralizes object creation, it relies on a switch statement to decide which object to instantiate. This means that if new grading classes are added, the factory method must be updated, which introduces a slight maintenance overhead.
 - No Exception Handling: If an invalid className is provided, the factory method returns null, which could lead to potential NullPointerExceptions if not handled properly. An exception or better error handling could be introduced.
@@ -144,9 +147,13 @@ Abstraction: The rest of the system can focus on the interface (TestGrading) wit
 
 ## Observer
 
----
+### Purpose (Observer)
 
-### Abstract Observer
+### Key Responsibilities (Observer)
+
+### Relevant Code (Observer)
+
+#### Abstract Observer
 
 ```java
 public interface TestMarker {
@@ -158,19 +165,47 @@ public interface TestMarker {
 }
 ```
 
-### Abstract Subject
+#### Abstract Subject
 
-### Concrete Observer
+#### Concrete Observer
 
-### Concrete Subject
+#### Concrete Subject
+
+### Limitations (Observer)
+
+### Benefits (Observer)
 
 ---
 
 ## Proxy
 
+
+### Purpose (Proxy)
+
+The `
+
+
+### Key Responsibilities (Proxy)
+
+### Relevant Code (Proxy)
+
+### Limitations (Proxy)
+
+### Benefits (Proxy)
+
 ---
 
 ## Service Locator
+
+### Purpose (Service Locator)
+
+### Key Responsibilities (Service Locator)
+
+### Relevant Code (Service Locator)
+
+### Limitations (Service Locator)
+
+### Benefits (Service Locator)
 
 ---
 
