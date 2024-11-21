@@ -1,0 +1,2 @@
+Hey Hey, Jalene Armstrong here!
+In light of recent dishonest academic activity in our course, our lecture included an additional requirement for the Wiki, and that is to display a code progression log of sorts, as the main programmer I'll document this section and display my code progression in the format of a timeline of events
