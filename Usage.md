@@ -6,6 +6,6 @@
 
 3. Once the confirmation message is received, seek the "student-results" folder, this will contain all generated PDF files for each student submission in the Submission batch, titled (student_id)_GradeReport, along with two(2) .txt files.
 
-4. Removed the "student-results" folder from the directory and store where necessary.
+4. Remove the "student-results" folder from the directory and store where necessary.
 
 5. Repeat steps 1 - 4 as much as desired, increasing the submission batch number accordingly for ease of tracking.
