@@ -152,9 +152,21 @@ Abstraction: The rest of the system can focus on the interface (TestGrading) wit
 
 ### Purpose (Observer)
 
+- **Dynamic Relationships**: Observers' ability to subscribe or unsubscribe to a subject at runtime provides the flexibility to build systems where relationships between components can change dynamically based on the system's current state, user interactions, or other conditions.
+- **Decoupling of Objects**: Facilitates a loose coupling between the subject (the observed object) and its observers by establishing a one-to-many relationship where the subject only knows that it is managing a list of observers, but not the specific details about their implementation.
+
+The **Observer** defines a one-to-many dependency between all involved parties. When the TaskMarker changes its state (PASS/FAIL), the subscribed observer is notified and updated automatically.
+
 ### Key Responsibilities (Observer)
+- **Test Status Tracking**: Upon being subscribed, the observer actively keeps track of the status of different tests (PASS/FAIL), which is then used in the PDF Generation aspect of the system.
 
 ### Relevant Code (Observer)
+```java
+gradingObserver = TestGradingManager.getGradingObserver();
+    if (!observers.contains(gradingObserver)) {
+        observers.add(gradingObserver);
+    }
+```
 
 #### Abstract Observer
 
@@ -168,34 +180,88 @@ public interface TestMarker {
 }
 ```
 
-#### Abstract Subject
-
-#### Concrete Observer
-
-#### Concrete Subject
-
 ### Limitations (Observer)
+- **Uncontrolled Notification Cascade**: Notifications can trigger additional updates in other observers, potentially leading to a chain reaction of unintended behaviors or performance issues.
 
 ### Benefits (Observer)
+- **Loose Coupling**: The subject and observers are decoupled, allowing independent development and maintenance of both components.
 
 ---
 
 ## Proxy
 
-
 ### Purpose (Proxy)
 
-The `
-
+- **Access Control**: Enables access to objects in this case, not yet available by providing a local placeholder that represents the object. This allows clients to interact with the proxy as if it were the actual object, while the proxy handles the communication with the remote system.
+- **Remote Access**: Enforces access control by acting as a gatekeeper to the real object.
 
 ### Key Responsibilities (Proxy)
+- **Gateway Duties**: Larps as the real object that the varies test wants to interact with, but as those original files are not available upon start up, the proxy stands as a placeholder and gateway between the relevant test and the original file.
 
 ### Relevant Code (Proxy)
 
+Below is an example of one of the proxies present in the system, especially for one of the files that is expected to be unzipped before use.
+
+```java
+public class ChatBotGeneratorProxy implements ChatBotGeneratorService {
+    @Override
+    public String generateChatBotLLM(int LLMcode) {
+        try {
+            String studentName = StudentService.getCurrentStudentName();
+            String classFilePath = "src/main/java/students/" + studentName + "/ChatBotGenerator.class";
+
+            CustomClassLoader classLoader = new CustomClassLoader();
+            Class<?> chatBotGeneratorClass = classLoader.loadClassFromFile(classFilePath);
+            Method method = chatBotGeneratorClass.getMethod("generateChatBotLLM", int.class);
+
+            if (Modifier.isStatic(method.getModifiers())) {
+                // Invoke static method
+                return (String) method.invoke(null, LLMcode);
+            } else {
+                // Invoke instance method
+                Object instance = chatBotGeneratorClass.getDeclaredConstructor().newInstance();
+                return (String) method.invoke(instance, LLMcode);
+            }
+        } catch (ClassNotFoundException | NoSuchMethodException | IllegalAccessException
+                | InvocationTargetException | InstantiationException e) {
+            return "Error: Could not invoke method.";
+        }
+    }
+
+    private class CustomClassLoader extends ClassLoader {
+
+        /**
+         * Loads a class from a file at the specified file path.
+         *
+         * @param filePath the file path to the `.class` file.
+         * @return the loaded {@code Class<?>} object.
+         * @throws ClassNotFoundException if the class file is not found or
+         * cannot be loaded.
+         */
+        public Class<?> loadClassFromFile(String filePath) throws ClassNotFoundException {
+            try {
+                File classFile = new File(filePath);
+                byte[] classData = new byte[(int) classFile.length()];
+
+                try (FileInputStream fis = new FileInputStream(classFile)) {
+                    fis.read(classData);
+                }
+
+                // Define and load the class using the parent ClassLoader
+                return defineClass(null, classData, 0, classData.length);
+            } catch (IOException e) {
+                throw new ClassNotFoundException("Class file not found at: " + filePath, e);
+            }
+        }
+    }
+}
+```
+
 ### Limitations (Proxy)
+- The multiple **Proxy** layers introduces extra complexity to the system.
 
 ### Benefits (Proxy)
-
+- **Controlled Access:** The proxy can manage and restrict access to the real object, providing an additional layer of security and ensuring that only authorized users or operations are allowed.
 ---
 
 ## Service Locator
