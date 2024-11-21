@@ -42,7 +42,7 @@ I emailed Dr. Mohammed several questions on areas I was confused about, those qu
 
 On Fridays, my first lecture is @9am for Human-Computer Interaction, but I planned to attend office hours early with Dr. Mohammed instead, so I sat waiting outside DCIT, until she arrived and joined me on the bench. After going through all the questions I asked via email and more, I added her commentary to the [Documentation Log](https://docs.google.com/document/d/1HHd-bjA545MWYcZ63CjhJrF0b42yfw0xhSxC6vcVNxU/edit?usp=sharing).
 
-### Miss’ Comments
+* Miss’ Comments
 > * Had no problems with the current layout of the files.
 > * Suggested to use the Template pattern for handling the zipped folders.
 > * Said we can use another pattern to make the code in group12 folder cleaner (if we want).
