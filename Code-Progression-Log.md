@@ -38,11 +38,21 @@ That same day, I planned to type up a Progress Log documentation for my team mem
 
 On Fridays, my first lecture is @9am for Human-Computer Interaction, but I planned to attend office hours early with Dr. Mohammed instead, so I sat waiting outside DCIT, until she arrived and joined me on the bench. After going through all the questions I asked via email and more, I added her commentary to the [Documentation Log](https://docs.google.com/document/d/1HHd-bjA545MWYcZ63CjhJrF0b42yfw0xhSxC6vcVNxU/edit?usp=sharing).
 
+### Miss’ Comments
+> * Had no problems with the current layout of the files.
+> * Suggested to use the Template pattern for handling the zipped folders.
+> * Said we can use another pattern to make the code in group12 folder cleaner (if we want).
+> * Said the original files can be promptly deleted within the run, the person doesn’t need to see the original files at all.
+> * Said the student folder with the grades and feedback can be placed anywhere, just state clearly where it’s expected to be.
+> * Said the tests are good to be in main (its where its supposed to be).
+> * Said the only files to be in the test folder is the system evaluation code.
+
 The day after, I implemented two(2) of miss’ suggestions/instructions, specifically bullet point #2 and #4.
 
-
 ## November 9th
+1. [Implemented Template pattern for ZipExtracting](https://github.com/JaleneA/Automated-Judge-System-Inator/commit/6151ef33638d80673407bd865a10a635f5f94f93)
 
+2. [Extracted files are now immediately deleted after use](https://github.com/JaleneA/Automated-Judge-System-Inator/commit/39181884a28815878e074eae3d7977f0983177e7)
 
 ## November 10-11th
 
