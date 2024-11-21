@@ -149,6 +149,7 @@ Abstraction: The rest of the system can focus on the interface (TestGrading) wit
 ---
 
 ## Observer
+The **TestGradingObserver** class implements the Observer pattern, which is responsible for keeping track of passing and failing tests that are graded for multiple files, and gives a total accumulation of results. It subscribes to the relevant TestGrading classes to perform its task.
 
 ### Purpose (Observer)
 
@@ -189,6 +190,7 @@ public interface TestMarker {
 ---
 
 ## Proxy
+The `ChatBot_Proxy` classes implements the Proxy pattern, which is responsible for being a placeholder and gateway between the ChatBot_Test classes and the original client provided files, that are not available immediately.
 
 ### Purpose (Proxy)
 
@@ -229,15 +231,6 @@ public class ChatBotGeneratorProxy implements ChatBotGeneratorService {
     }
 
     private class CustomClassLoader extends ClassLoader {
-
-        /**
-         * Loads a class from a file at the specified file path.
-         *
-         * @param filePath the file path to the `.class` file.
-         * @return the loaded {@code Class<?>} object.
-         * @throws ClassNotFoundException if the class file is not found or
-         * cannot be loaded.
-         */
         public Class<?> loadClassFromFile(String filePath) throws ClassNotFoundException {
             try {
                 File classFile = new File(filePath);
@@ -265,16 +258,36 @@ public class ChatBotGeneratorProxy implements ChatBotGeneratorService {
 ---
 
 ## Service Locator
+The `StudentSevice` class implements the Service Locator pattern, which is responsible for keeping track of the student ID of the current student submission being processed. Its purpose is to decouple the process of obtaining the student ID from the actual student submission folder provided by the client to offer it for other processes, enabling more flexible and manageable dependency injection.
 
 ### Purpose (Service Locator)
+- **Centralized Access to Services**: Acts as a registry where services can be registered and later retrieved by processes who needs them. This allowing to access that service without needing to know how to instantiate or manage them, centralizing service management in one location.
 
 ### Key Responsibilities (Service Locator)
+- **Student ID Tracking**: Keeps up-to-date with the Student ID extracted from the student submission currently being processed.
 
 ### Relevant Code (Service Locator)
+```java
+package servicelocator;
+
+public class StudentService {
+    private static String currentStudentName;
+
+    public static String getCurrentStudentName() {
+        return currentStudentName;
+    }
+
+    public static void setCurrentStudentName(String studentName) {
+        currentStudentName = studentName;
+    }
+}
+```
 
 ### Limitations (Service Locator)
+- **Hidden Dependencies**: The Service Locator can obscure the dependencies of a class, making it harder to understand what services the class actually requires. This can lead to code that is difficult to test, maintain, or refactor, as the dependencies are not explicitly declared.
 
 ### Benefits (Service Locator)
+- **Centralized Management**: The Service Locator provides a centralized point for managing and configuring services, making it easier to manage dependencies and replace or update services without affecting the client code.
 
 ---
 
