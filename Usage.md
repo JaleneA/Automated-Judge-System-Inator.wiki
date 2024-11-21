@@ -1,17 +1,12 @@
 # Usage
 
-## Wise Words To Note
->
-> 1. Wait for Java to fire up!
-> 2. Put your main submission folder in src/main/java/resources
->
-> > (NB. Make sure its titled with the naming convention "Submission_Batch_(a number)")
-> > (One is provided for you :D ~ You're welcome )
->
-> 3. Run App.java!
-> 4. See the generated reports in the student-results folder!
-> 5. Run SystemEvaluation in Testing!
+***
+1. Place your zipped folder filled with at most 50 zipped folders in the file path src/main/java/resources, ensuring that it adheres to the naming convention "Submission_Batch_(number of choice)".
 
-## Configuration
+2. Run App.java, observing the output in the terminal, which will indicate when automated grading is completed.
 
-## Troubleshooting
+3. Once the confirmation message is received, seek the "student-results" folder, this will contain all generated PDF files for each student submission in the Submission batch, titled (student_id)_GradeReport, along with two(2) .txt files.
+
+4. Removed the "student-results" folder from the directory and store where necessary.
+
+5. Repeat steps 1 - 4 as much as desired, increasing the submission batch number accordingly for ease of tracking.
