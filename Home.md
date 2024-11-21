@@ -41,7 +41,8 @@ This project was created by:
 - **Jalene Armstrong**
   - Project Lead
   - Main Programmer
-- **Renaldo Walker**
+  - Video Presentation
+- **Ronaldo Walker**
   - Structural Test Case Writer
 - **Daniel Young**
   - Video Presentation
