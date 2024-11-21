@@ -14,7 +14,7 @@ Welcome to the **Automated-Judge-System-Inator** (AJSI) wiki! This project was d
     : Detailed information on the design patterns used in the project.
 - [References](References)
     : View the resources, tools, and materials used in the project.
-- [Progression Log](Code Progression Log)
+- [Code Progression Log](Progression Log)
     : Take a peek behind the scenes on the development of this project.
 
 ---
