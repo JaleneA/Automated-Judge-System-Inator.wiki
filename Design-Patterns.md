@@ -5,7 +5,7 @@ This page outlines the design patterns implemented in the Automated-Judge-System
 [<- Back to Home](Home)
 
 ## Class Diagram
-[[https://imgur.com/Y3DlyIQ|alt=Class Diagram]]
+![Class Diagram](https://imgur.com/Y3DlyIQ)
 
 ## Pattern Overview
 
