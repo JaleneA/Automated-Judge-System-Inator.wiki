@@ -1,6 +1,5 @@
 # Usage
 
-***
 1. Place your zipped folder filled with at most 50 zipped folders in the file path src/main/java/resources, ensuring that it adheres to the naming convention "Submission_Batch_(number of choice)".
 
 2. Run App.java, observing the output in the terminal, which will indicate when automated grading is completed.
