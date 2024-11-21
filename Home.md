@@ -4,9 +4,7 @@ Welcome to the **Automated-Judge-System-Inator** (AJSI) wiki! This project was d
 
 ## Quick Links
 
-- **[Introduction](Introduction)**
-    : Learn about the project's goals, context, and overview.
-- [Getting Started](Getting-Started)
+- **[Getting Started](Getting-Started)**
     : Step-by-step instructions for setting up and running the project.
 - [Usage](Usage)
     : Find details on how to use the project’s features effectively.
