@@ -8,14 +8,10 @@ Welcome to the **Automated-Judge-System-Inator** (AJSI) wiki! This project was d
     : Learn about the project's goals, context, and overview.
 - [Getting Started](Getting-Started)
     : Step-by-step instructions for setting up and running the project.
-- [Features](Features)
-    : Explore the functionality and capabilities of the project.
 - [Usage](Usage)
     : Find details on how to use the project’s features effectively.
 - [Design Patterns](Design-Patterns)
     : Detailed information on the design patterns used in the project.
-- [FAQs](FAQs)
-    : Get answers to common questions and troubleshooting tips.
 - [References](References)
     : View the resources, tools, and materials used in the project.
 
